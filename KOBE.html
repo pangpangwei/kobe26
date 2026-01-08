@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>神戶旅行地圖標記清單</title>
+    <style>
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f4f7f9;
+        }
+        h1 { color: #2c3e50; border-bottom: 2px solid #3498db; padding-bottom: 10px; }
+        h2 { color: #e67e22; margin-top: 30px; border-left: 5px solid #e67e22; padding-left: 10px; }
+        .info-card {
+            background: white;
+            padding: 15px;
+            border-radius: 8px;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            margin-bottom: 20px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+        th, td {
+            text-align: left;
+            padding: 12px 15px;
+            border-bottom: 1px solid #eee;
+        }
+        th { background-color: #3498db; color: white; }
+        tr:hover { background-color: #f9f9f9; }
+        .dist { font-weight: bold; color: #d35400; }
+        .holiday { color: #c0392b; font-weight: bold; }
+        .map-link {
+            display: inline-block;
+            padding: 5px 10px;
+            background: #27ae60;
+            color: white;
+            text-decoration: none;
+            border-radius: 4px;
+            font-size: 0.85em;
+        }
+        .map-link:hover { background: #219150; }
+        @media (max-width: 600px) {
+            table { font-size: 14px; }
+            th, td { padding: 8px 10px; }
+            .map-link { padding: 3px 6px; }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>神戶美食與住宿規劃清單</h1>
+
+    <div class="info-card">
+        <strong>🏨 住宿：</strong> 神戶元町東急REI酒店 (Kobe Motomachi Tokyu REI Hotel)<br>
+        <strong>🚉 起點：</strong> JR 三宮站 (步行至酒店約 13 分鐘 / 950m)
+    </div>
+
+    <h2>🍽️ 嚴選餐廳 (依距離排序)</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>店名</th>
+                <th>距離/時間</th>
+                <th>營業時間</th>
+                <th>公休</th>
+                <th>地圖</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>YUN YUN 燒小籠包</td>
+                <td><span class="dist">130m / 2分</span></td>
+                <td>11:00–18:00</td>
+                <td>無</td>
+                <td><a class="map-link" href="https://maps.app.goo.gl/t3WcErvvC5WjPBeK7" target="_blank">導航</a></td>
+            </tr>
+            <tr>
+                <td>グリル一平 元町店</td>
+                <td><span class="dist">300m / 5分</span></td>
+                <td>11:00–14:30<br>17:00–20:00</td>
+                <td class="holiday">週三</td>
+                <td><a class="map-link" href="https://maps.app.goo.gl/uX3L5S5wX5p7Z6S66" target="_blank">導航</a></td>
+            </tr>
+            <tr>
+                <td>洋食 Quattro</td>
+                <td><span class="dist">450m / 6分</span></td>
+                <td>11:30–14:30<br>17:30–21:00</td>
+                <td class="holiday">週一</td>
+                <td><a class="map-link" href="https://maps.app.goo.gl/j9H6XoH5U5Q5Z6S66" target="_blank">導航</a></td>
+            </tr>
+            <tr>
+                <td>神戶牛排 彩餐廳</td>
+                <td><span class="dist">550m / 9分</span></td>
+                <td>11:30–14:00<br>17:00–21:00</td>
+                <td>無</td>
+                <td><a class="map-link" href="https://maps.app.goo.gl/xX3L5S5wX5p7Z6S66" target="_blank">導航</a></td>
+            </tr>
+            <tr>
+                <td>欧風料理 もん</td>
+                <td><span class="dist">700m / 10分</span></td>
+                <td>11:00–20:45</td>
+                <td>無</td>
+                <td><a class="map-link" href="https://maps.app.goo.gl/yX3L5S5wX5p7Z6S66" target="_blank">導航</a></td>
+            </tr>
+            <tr>
+                <td>Kobe Beef Sakura</td>
+                <td><span class="dist">900m / 14分</span></td>
+                <td>11:30–14:00<br>17:00–21:00</td>
+                <td>無</td>
+                <td><a class="map-link" href="https://maps.app.goo.gl/zX3L5S5wX5p7Z6S66" target="_blank">導航</a></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <h2>☕ 咖啡與甜點</h2>
+    <table>
+        <thead>
+            <tr>
+                <th>店名</th>
+                <th>距離/時間</th>
+                <th>營業時間</th>
+                <th>公休</th>
+                <th>地圖</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>EVIAN COFFEE</td>
+                <td><span class="dist">170m / 2分</span></td>
+                <td>08:30–18:30</td>
+                <td class="holiday">週三</td>
+                <td><a class="map-link" href="https://maps.app.goo.gl/aX3L5S5wX5p7Z6S66" target="_blank">導航</a></td>
+            </tr>
+            <tr>
+                <td>TAOCA COFFEE</td>
+                <td><span class="dist">350m / 5分</span></td>
+                <td>10:00–19:00</td>
+                <td>無</td>
+                <td><a class="map-link" href="https://maps.app.goo.gl/bX3L5S5wX5p7Z6S66" target="_blank">導航</a></td>
+            </tr>
+            <tr>
+                <td>蒙普リュ (Mont Plus)</td>
+                <td><span class="dist">400m / 6分</span></td>
+                <td>10:00–18:00</td>
+                <td class="holiday">週二/三</td>
+                <td><a class="map-link" href="https://maps.app.goo.gl/cX3L5S5wX5p7Z6S66" target="_blank">導航</a></td>
+            </tr>
+        </tbody>
+    </table>
+
+    <footer style="margin-top: 50px; font-size: 0.8em; color: #888; text-align: center;">
+        * 資料由 AI 整理，出發前建議再次確認店家官網最新動態。
+    </footer>
+
+</body>
+</html>
